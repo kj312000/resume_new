@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kaustubh Jadhav — Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#ffffff; --card:#ffffff; --text:#0b1220; --muted:#6b7280; --accent:#0ea5ff; --accent-2:#7c3aed; --border:#e6eef8;
+      --pill:#f1f5f9;
+    }
+    *{box-sizing:border-box;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+    body{margin:0;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;padding:36px}
+    .wrap{max-width:900px;margin:0 auto}
+
+    .resume{display:grid;grid-template-columns:1fr 300px;gap:28px;background:var(--card);padding:28px;border-radius:10px;border:1px solid var(--border);box-shadow:0 4px 20px rgba(0,0,0,0.05)}
+
+    .head{display:flex;align-items:center;gap:18px}
+    .avatar{width:96px;height:96px;border-radius:8px;background:linear-gradient(135deg,var(--accent-2),var(--accent));display:flex;align-items:center;justify-content:center;font-weight:700;color:white;font-size:28px;box-shadow:0 4px 10px rgba(0,0,0,0.1)}
+    .title h1{margin:0;font-size:22px}
+    .title p{margin:6px 0 0;color:var(--muted);font-size:13px}
+
+    .contact{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .pill{background:var(--pill);padding:8px 10px;border-radius:8px;font-size:13px;color:var(--text);border:1px solid #eef2ff;text-decoration:none;box-shadow:0 2px 6px rgba(0,0,0,0.04)}
+    a.link{color:var(--accent);text-decoration:none;font-weight:600}
+
+    main{padding-right:6px}
+    section{margin-top:18px;padding:16px;border-radius:8px;background:#fff;border:1px solid #f1f5f9;box-shadow:0 4px 14px rgba(0,0,0,0.04)}
+    h2{font-size:15px;margin:0 0 10px 0;color:var(--accent-2)}
+    .muted{color:var(--muted);font-size:13px}
+    p.lead{margin:0;color:var(--text);line-height:1.6}
+
+    .job{margin-bottom:12px;padding:12px;border-radius:8px;background:#fbfdff;border:1px solid #f1f5f9;box-shadow:0 2px 8px rgba(0,0,0,0.04)}
+    .job h3{margin:0;font-size:15px}
+    .meta{display:flex;gap:8px;align-items:center;margin-top:6px}
+    .meta .when{color:var(--muted);font-size:13px}
+    .bullets{margin:10px 0 0 16px}
+    .bullets li{margin-bottom:8px;color:var(--text)}
+
+    aside{padding-left:6px}
+    .panel{background:#fbfdff;padding:14px;border-radius:8px;border:1px solid #f1f5f9;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,0,0,0.04)}
+    .panel h3{margin:0 0 8px 0;font-size:14px;color:var(--accent-2)}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .badge{display:inline-block;padding:6px 10px;border-radius:6px;background:var(--pill);font-size:13px;color:var(--text);border:1px solid #eef2ff;box-shadow:0 1px 3px rgba(0,0,0,0.05)}
+
+    .project{padding:10px;border-radius:8px;background:#ffffff;border:1px solid #f1f5f9;margin-bottom:10px;box-shadow:0 2px 6px rgba(0,0,0,0.04)}
+    .project strong{display:block}
+    .small{font-size:13px;color:var(--muted)}
+
+    .actions{margin-top:14px;display:flex;gap:10px}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));padding:10px 14px;border-radius:8px;color:white;text-decoration:none;font-weight:600;box-shadow:0 3px 8px rgba(0,0,0,0.1)}
+    .btn-outline{padding:10px 14px;border-radius:8px;border:1px solid #eef2ff;color:var(--muted);text-decoration:none;box-shadow:0 1px 4px rgba(0,0,0,0.05)}
+
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .achievements li, .languages li, .interests li{margin-bottom:6px}
+
+    @media (max-width:900px){.resume{grid-template-columns:1fr;}.avatar{width:72px;height:72px;font-size:20px}}
+
+    @media print{body{padding:0;background:white;color:black}.resume{box-shadow:none;border:none;background:white}.btn-primary,.btn-outline{display:none}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="resume">
+      <main>
+        <div class="head">
+          <div class="avatar" id="avatar">KJ</div>
+          <div class="title">
+            <h1>Kaustubh Jadhav</h1>
+            <p class="muted">Full Stack Developer • MERN & MEAN • Cloud & DevOps</p>
+            <div class="contact">
+              <a class="pill" href="mailto:kaustubhjadhav36@gmail.com">✉ kaustubhjadhav36@gmail.com</a>
+              <a class="pill" href="tel:+919146767368">📞 +91 91467 67368</a>
+              <a class="pill" href="https://www.linkedin.com/in/kaustubh-jadhav-07a430175/" target="_blank">LinkedIn</a>
+              <a class="pill" href="https://github.com/kj312000" target="_blank">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <section>
+          <h2>Professional Summary</h2>
+          <p class="lead">Full Stack Developer with 4+ years of experience delivering scalable, secure web applications using MERN and MEAN stacks. Experienced with cloud (Azure), container orchestration (Kubernetes), microservices (NestJS), and CI/CD automation. Strong collaborator with a track record of improving delivery velocity and product quality.</p>
+        </section>
+
+        <section>
+          <h2>Experience</h2>
+          <div class="job">
+            <h3>Tech Mahindra — Senior Software Developer</h3>
+            <div class="meta"><div class="when">Nov 2022 - Present</div><div class="muted">• MERN • Azure • Kubernetes • CI/CD</div></div>
+            <ul class="bullets">
+              <li>Spearheaded an enterprise MERN platform, improving user engagement by <strong>30%</strong>.</li>
+              <li>Built microservices with NestJS and deployed containerized workloads on Kubernetes.</li>
+              <li>Automated CI/CD pipelines using Azure DevOps, reducing release cycles by <strong>40%</strong>.</li>
+            </ul>
+          </div>
+          <div class="job">
+            <h3>PPLwork — Client Engineer</h3>
+            <div class="meta"><div class="when">Feb 2022 - Sep 2022</div><div class="muted">• MEAN • Real-time • Client-facing</div></div>
+            <ul class="bullets">
+              <li>Delivered customized MEAN solutions, increasing client satisfaction by <strong>25%</strong>.</li>
+              <li>Implemented real-time dashboards and mentored junior engineers.</li>
+            </ul>
+          </div>
+          <div class="job">
+            <h3>Wingrow Agritech — Full Stack Developer</h3>
+            <div class="meta"><div class="when">Oct 2021 - Feb 2022</div><div class="muted">• MERN • Azure • Analytics</div></div>
+            <ul class="bullets">
+              <li>Built an end-to-end agritech platform and integrated analytics for actionable insights.</li>
+              <li>Adopted TDD practices which reduced post-release bugs by <strong>20%</strong>.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>Projects</h2>
+          <div class="project">
+            <strong>Agritech Management System</strong>
+            <div class="small">End-to-end agriculture operations platform with inventory, analytics, and crop tracking.</div>
+          </div>
+          <div class="project">
+            <strong>E-commerce Platform</strong>
+            <div class="small">Scalable MERN-based solution with product catalog, cart, auth, and payments.</div>
+          </div>
+          <div class="project">
+            <strong>Supply Chain Dashboards</strong>
+            <div class="small">TrackFirst, Warehouse Management, Transportation, Supplier Analytics, FreightFirst Dashboard.</div>
+          </div>
+          <div class="project">
+            <strong>Supply and Trading Dashboards</strong>
+            <div class="small">Pre-Trading (Product/Crude), Pre-Trading Analytics Dashboards, Pre-Trading Mobile Application.</div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Education & Certifications</h2>
+          <div class="two-col">
+            <div>
+              <div class="small"><strong>B.Tech</strong> — Mechanical Engineering, Vishwakarma Institute of Technology, Pune (2022)</div>
+            </div>
+            <div>
+              <div class="small"><strong>Certifications</strong> — Full Stack (MERN & MEAN), Dell Web Dev Certification</div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Achievements & Activities</h2>
+          <ul class="achievements">
+            <li>Active hackathon participant — received awards for innovative web solutions.</li>
+            <li>Contributor to open-source MERN utilities on GitHub.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Professional Development</h2>
+          <ul class="achievements">
+            <li>Attended advanced workshops on React.js and Node.js.</li>
+            <li>Active participant in hackathons; received accolades for innovative web solutions.</li>
+          </ul>
+        </section>
+
+      </main>
+
+      <aside>
+        <div class="panel">
+          <h3>Skills</h3>
+          <div class="skills">
+            <span class="badge">React.js</span>
+            <span class="badge">Angular</span>
+            <span class="badge">Node.js</span>
+            <span class="badge">NestJS</span>
+            <span class="badge">Express.js</span>
+            <span class="badge">MongoDB</span>
+            <span class="badge">MySQL</span>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Tools & DevOps</h3>
+          <div class="skills">
+            <span class="badge">Azure</span>
+            <span class="badge">Kubernetes</span>
+            <span class="badge">Docker</span>
+            <span class="badge">CI/CD</span>
+            <span class="badge">Redis</span>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Languages</h3>
+          <ul class="languages">
+            <li>English — Professional</li>
+            <li>Marathi — Native</li>
+            <li>Hindi — Fluent</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Interests</h3>
+          <ul class="interests">
+            <li>Open-source development</li>
+            <li>Trading analytics</li>
+            <li>Community teaching & mentoring</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Contact & Links</h3>
+          <div class="small">Email: <a class="link" href="mailto:kaustubhjadhav36@gmail.com">kaustubhjadhav36@gmail.com</a></div>
+          <div class="small">Phone: +91 91467 67368</div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    (function(){
+      const avatar = document.getElementById('avatar');
+      avatar.addEventListener('click', ()=>{
+        const url = prompt('Paste image URL for your photo (or cancel):');
+        if(url){
+          avatar.innerHTML = '';
+          const img = document.createElement('img'); img.src = url; img.alt = 'Profile photo'; img.style.width='100%'; img.style.height='100%'; img.style.objectFit='cover'; img.style.borderRadius='8px';
+          avatar.appendChild(img);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
